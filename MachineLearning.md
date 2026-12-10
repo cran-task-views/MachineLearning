@@ -3,7 +3,7 @@ name: MachineLearning
 topic: Machine Learning & Statistical Learning
 maintainer: Torsten Hothorn, Hannah Frick, Lucas Kook
 email: Torsten.Hothorn@R-project.org
-version: 2026-09-21
+version: 2026-12-10
 source: https://github.com/cran-task-views/MachineLearning/
 ---
 
