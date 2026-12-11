@@ -3,7 +3,7 @@ name: MachineLearning
 topic: Machine Learning & Statistical Learning
 maintainer: Torsten Hothorn, Hannah Frick, Lucas Kook
 email: Torsten.Hothorn@R-project.org
-version: 2026-09-21
+version: 2026-12-10
 source: https://github.com/cran-task-views/MachineLearning/
 ---
 
@@ -154,7 +154,9 @@ roughly structured into the following topics:
     `r pkg("abess", priority = "core")`. Sparse principal component
     analysis with multiple components, providing regularized
     unsupervised dimension reduction for high-dimensional data, is
-    implemented in package `r pkg("msPCA")`.
+    implemented in package `r pkg("msPCA")`. Penalized Buckley-James
+    regression for right-censored survival data with high-dimensional
+    covariates is available in package `r pkg("bujar")`.
 -   *Boosting and Gradient Descent* : Various forms of gradient boosting
     are implemented in package
     `r pkg("gbm", priority = "core")` (tree-based functional
@@ -169,7 +171,13 @@ roughly structured into the following topics:
     `r pkg("GMMBoost")`. GAMLSS models can be fitted using
     boosting by `r pkg("gamboostLSS")`. `r pkg("adabag")` implements the
     classical AdaBoost algorithm with added functionality, such as variable
-    importances.
+    importances. Buckley-James boosting for right-censored survival data
+    (with componentwise least squares, smoothing splines, regression trees
+    or MARS as base learners) is implemented in `r pkg("bujar")`.
+    Package `r pkg("irboost")` implements iteratively reweighted boosting
+    for robust generalized linear and accelerated failure time models,
+    using concave-convex loss functions whose observation weights help
+    identify outliers.
 -   *Support Vector Machines and Kernel Methods* : The function `svm()`
     from `r pkg("e1071", priority = "core")` offers an
     interface to the LIBSVM library and package
